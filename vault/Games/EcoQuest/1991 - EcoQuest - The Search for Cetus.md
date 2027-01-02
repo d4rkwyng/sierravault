@@ -72,14 +72,17 @@ The floppy disk version asks for a door code, which is printed in *Adam's EcoNew
 | Publication | Score |
 |---|---|
 | VCW (Italy), April 1992 | 94.3%[^ref-46] |
+| Play Time (Germany) | 94%[^ref-53] |
 | Joystick (France), April 1992 | 90%[^ref-47] |
 | Computer Game Review, March 1992 | 85%[^ref-33] |
+| Génération 4 (France), April 1992 | 83%[^ref-54] |
 | ACE, March 1992 | 820/1000[^ref-35] |
 | Pelit (Finland), 2/1992 | 80/100[^ref-48] |
 | Tilt (France), 1992 | 15/20[^ref-37] |
 | Power Play (Germany), June 1992 | 73%[^ref-36] |
 | PC Games (Germany), July 1993, CD version | 72%[^ref-38] |
 | PC Review, 1992 | 7/10[^ref-32] |
+| ASM (Germany), May 1992 | 7/12[^ref-55] |
 | PC Joker (Germany), May 1992 | 58%[^ref-49] |
 | Game Bytes, May 1992 | Recommended[^ref-29] |
 | Game Players PC Entertainment, 1992 | Not scored[^ref-50] |
@@ -88,6 +91,8 @@ The floppy disk version asks for a door code, which is printed in *Adam's EcoNew
 **Art and sound.** ACE wrote of "simply stunning visuals and an atmospheric soundtrack".[^ref-35] Tilt thought the undersea city sumptuous and wondered whether the sounds had been recorded in the sea itself.[^ref-37]
 
 **Length and difficulty.** Tilt's Thomas Alexandre finished it in three and a half hours and said that only its short life kept it from an 18.[^ref-37] ACE called it "painfully easy" for experts but "a genuinely successful attempt to produce a family game with a message".[^ref-35] PC Joker was harsher, finding a green fairy tale with good ideas but too little in it.[^ref-49] Sue James of PC Review liked its variety and graphics but thought £34.99 a lot for a "once-only program".[^ref-32]
+
+**Language.** Critics in France and Germany regretted that a game for children had arrived only in English. ASM thought that players would need at least three years of school English.[^ref-54][^ref-55]
 
 **The message.** "Parents should enjoy playing right alongside their kids," wrote one of Computer Game Review's three critics.[^ref-33] Leslie Eiser of Game Players praised the accuracy of its science and expected it to hold "anyone from 9 to 99".[^ref-50]
 
@@ -205,3 +210,6 @@ The artwork on the CD was scaled down or altered in places. A fan patch by Dooml
 [^ref-50]: [Game Players PC Entertainment Vol. 5 No. 3](https://archive.org/details/GPPCEVol5No3/page/n65/mode/1up) – Leslie Eiser, p. 64
 [^ref-51]: [InterAction, Spring 1992](https://archive.org/details/013_InterAction_Volume_5_Number_1_Spring_1992/page/n19/mode/1up) – Lorelei Shannon, "A Partnership for the Planet", p. 20
 [^ref-52]: [InterAction, Spring 1993](https://archive.org/details/017_InterAction_Volume_6_Number_1_June_1993) – CD version "should be out the door as the magazine hits the stands"
+[^ref-53]: [MobyGames – critic reviews](https://www.mobygames.com/game/584/ecoquest-the-search-for-cetus/reviews/) – Play Time, 94%
+[^ref-54]: [Génération 4 #43 (France)](https://archive.org/details/generation4-magazine-043/page/n53/mode/1up) – Didier Latil, p. 106, 83% (French)
+[^ref-55]: [ASM 5/92 (Germany)](https://archive.org/details/asm_magazine-1992-05/page/n41/mode/1up) – "man", p. 42, overall 7 of 12 (German)
